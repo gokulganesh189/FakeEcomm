@@ -30,8 +30,6 @@ class GetProducts(APIView):
         result = []
        
         for item in cache_values:
-        
-            print("=====================", item.get(field, "No Name"))
             if item.get(field, "No Name") == search_value:
                 result.append(item)
         return result

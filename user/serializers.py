@@ -19,6 +19,7 @@ class LoginSerializer(serializers.Serializer):
 
         return {
             "message":"success",
-            "refresh": str(refresh),
             "access": str(refresh.access_token),
+            "refresh": str(refresh),
+            
         }
