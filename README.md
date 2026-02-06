@@ -11,10 +11,10 @@ This application stores Product details and retrive them from cache and db
 - cryptography (Fernet encryption)
 
 ## Setup Instructions
-1 .python3 -m venv env
-2 .cd env
-3 .pip install --upgrade pip
-4 .pip install -r requirements.txt
+- python3 -m venv env
+- cd env
+- pip install --upgrade pip
+- pip install -r requirements.txt
 
 ### Clone Repository / Unzip Project
 
@@ -23,9 +23,9 @@ git clone https://github.com/gokulganesh189/FakeEcomm.git
 cd Ecomm
 ```
 # commands to setup server
-python manage.py makemigrations
-python manage.py migrate
-python manage.py createsuperuser
-python manage.py runserver
+- python manage.py makemigrations
+- python manage.py migrate
+- python manage.py createsuperuser
+- python manage.py runserver
 
 
