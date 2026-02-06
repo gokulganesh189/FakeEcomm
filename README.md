@@ -11,10 +11,10 @@ This application stores Product details and retrive them from cache and db
 - cryptography (Fernet encryption)
 
 ## Setup Instructions
-python3 -m venv env
-cd env
-pip install --upgrade pip
-pip install -r requirements.txt
+1 .python3 -m venv env
+2 .cd env
+3 .pip install --upgrade pip
+4 .pip install -r requirements.txt
 
 ### Clone Repository / Unzip Project
 
